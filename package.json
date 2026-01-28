@@ -1,0 +1,33 @@
+{
+  "name": "todo-list-app",
+  "version": "1.0.0",
+  "description": "A simple todo list application",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tailwindcss -i ./src/style.css -o ./dist/style.css --config tailwind.config.js --watch",
+    "build": "tailwindcss -i ./src/style.css -o ./dist/style.css --config tailwind.config.js --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shini66/dark-porfilio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shini66/dark-porfilio/issues"
+  },
+  "homepage": "https://github.com/shini66/dark-porfilio#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "@tailwindcss/postcss": "^4.1.17",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.0.0"
+  },
+  "dependencies": {
+    "iconify-icon": "^3.0.2"
+  }
+}
