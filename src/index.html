@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="./assets/icons8-estrella-48.png" type="image/png">
+
+    <link href="../dist/style.css" rel="stylesheet">
+    
+    <title>Lista de Tareas</title>
+</head>
+<body class="bg-white text-gray-900">
+    
+    <header class="p-4 shadow-md flex justify-between items-center">
+        <nav class="flex items-center gap-4">
+            <img src="./assets/icons8-estrella-48.png" alt=".."  class="w-8 h-8">
+            <ul class="flex gap-4">
+                <li><a href="#">Tareas Pendientes</a></li>
+                <li><a href="#">Tareas Completadas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="max-w-2xl mx-auto mt-8 p-4">
+        <section class="bg-gray-100 p-6 rounded-lg shadow-md">
+            <h1 class="text-2xl font-bold mb-4">Mi Lista de Tareas</h1>
+            <form id="task-form" class="flex gap-2 mb-4">
+                <input type="text" id="task-input" placeholder="Agregar nueva tarea..." class="w-auto flex-grow border border-gray-300 rounded px-2 py-1" required>
+                <button id="task-submit" class="bg-blue-500 text-white px-4 py-2 rounded">Agregar</button>
+            </form>
+        </section>
+        <br>
+        <section class="bg-gray-100 p-6 rounded-lg shadow-md">
+                <ul id="task-list">
+                    <li>Sin tareas creadas</li>
+                </ul>
+        </section>
+        <br>
+        <section class="bg-gray-100 p-6 rounded-lg shadow-md">
+            <button id="task-clear" class="bg-red-500 text-white px-4 py-2 rounded">Limpiar todas la tareas</button>
+        </section>
+
+    </main>
+
+</body>
+</html>
