@@ -7,8 +7,11 @@
     <link rel="icon" href="./assets/icons8-estrella-48.png" type="image/png">
 
     <link href="../dist/style.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/helpers.js"></script>
     
     <title>Lista de Tareas</title>
+
 </head>
 <body class="bg-white text-gray-900">
     
@@ -43,64 +46,11 @@
 
     </main>
 
+    <script src="./js/app.js"></script>
     <script>
-
-        var isClearList = true;
-        var taskList = document.getElementById('task-list');
-        const taskInput = document.getElementById('task-input');
-        const taskCreate = document.getElementById('task-submit');
-        const taskClearAll = document.getElementById('task-clear');
-
-        function createTaskElement(taskText) {
-            const li = document.createElement('li');
-            li.textContent = taskText;
-            return li;
-        }
-        function clearAllTasks() {
-            taskList.innerHTML = '<li>Sin tareas creadas</li>';
-            isClearList = true;
-        }
-
-        taskCreate.addEventListener('click', (event) => {
-            event.preventDefault();
-            const taskText = taskInput.value.trim();
-            if (taskText !== '') {
-                
-                if(isClearList){
-                    taskList.innerHTML = '';
-                    isClearList = false;
-                }
-
-                const newTask = createTaskElement(taskText);
-
-                const elementTemplate = '<li class="flex justify-between items-center py-2">' +
-                                        '<span>' + taskText + '</span>' +
-                                        '<button class="bg-red-500 text-white px-2 py-1 rounded ml-4 delete">-</button>' +
-                                      '</li>';
-
-                taskList.innerHTML += elementTemplate;
-                taskInput.value = '';
-            }
-        });
-
-        taskClearAll.addEventListener('click', (event) => {
-            event.preventDefault();
-            clearAllTasks();
-        });
-
-        document.getElementById('task-list').addEventListener('click', (event) => {
-            if (event.target && event.target.classList.contains('delete')) {
-                const taskItem = event.target.parentElement;
-                taskItem.remove();
-
-                if (taskList.children.length === 0) {
-                    clearAllTasks();
-                }
-            }
-        });
-
-
+        renderTasks();
     </script>
+
 
 </body>
 </html>
