@@ -46,7 +46,7 @@ function renderTasks() {
     taskList.innerHTML = '';
 
     if (tasks.length === 0) {
-        taskList.innerHTML = '<li class="text-gray-500 text-center>Sin tareas creadas</li>';
+        taskList.innerHTML = '<li class="text-gray-500 text-center">Sin tareas creadas</li>';
         return;
     }
 
@@ -56,7 +56,7 @@ function renderTasks() {
 
         li.innerHTML = `
             <span data-id="${task.id}">${task.text}</span>
-            <button data-id="${task.id}" class="delete bg-red-500 text-white px-2 py-1 rounded ml-4 delete">-</button>
+            <button data-id="${task.id}" class="delete bg-red-500 text-white px-2 py-1 rounded ml-4">-</button>
         `;
         taskList.appendChild(li);
     });
@@ -74,7 +74,6 @@ function clearAllTasks() {
             saveTasksToLocalStorage();
             renderTasks();
             toastMessage('Todas las tareas han sido eliminadas.');
-            taskList.innerHTML = '<li>Sin tareas creadas</li>';
         }
     })
 
